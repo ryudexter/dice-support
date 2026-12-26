@@ -16,9 +16,13 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 **How do I change the number of dice?** Use the minus and plus buttons at the bottom, from one to six dice. On an Apple Watch, turn the Digital Crown.
 
-**Where are the other dice and looks?** Tap the number of dice at the bottom, such as "2 dice". A panel opens with two tabs, Dice and Looks. Tap anything to see it on the table before you decide.
+**Where are the other dice, games, looks and sounds?** Tap the number of dice at the bottom, such as "2 dice". A panel opens with four tabs: Dice, Games, Looks and Sounds. Tap anything to see it on the table, or hear it, before you decide.
 
-**What costs money?** The classic cream dice are free. Six kinds of dice, a set of coins and four looks are sold separately. You buy each one once and keep it. There are no subscriptions, and nothing is random: you always see exactly what you get. "Everything" unlocks all eleven.
+**What costs money?** The classic cream dice and the tabletop sound are free. Six kinds of dice, a set of coins, ten board game tables, four looks and four sets of sounds are sold separately. You buy each one once and keep it. There are no subscriptions, and nothing is random: you always see exactly what you get. "Everything" unlocks all 25.
+
+**How do I turn the sound off?** Tap the speaker in the top right corner. Tap it again to turn the sound back on.
+
+**How do I keep some dice and throw the rest?** In Five Dice and Ten Thousand, tap the small dice under the table to keep them, then throw. The round arrow starts a new turn.
 
 **How do I flip coins?** Coin Flip is in the panel's Dice tab. Choose "All at once" or "One by one", and use minus and plus for one to six coins. Then tap or shake as usual.
 
