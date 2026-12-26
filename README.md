@@ -18,7 +18,9 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 **Where are the other dice and looks?** Tap the number of dice at the bottom, such as "2 dice". A panel opens with two tabs, Dice and Looks. Tap anything to see it on the table before you decide.
 
-**What costs money?** The classic cream dice are free. Six kinds of dice and four looks are sold separately. You buy each one once and keep it. There are no subscriptions, and nothing is random: you always see exactly what you get. "Everything" unlocks all ten.
+**What costs money?** The classic cream dice are free. Six kinds of dice, a set of coins and four looks are sold separately. You buy each one once and keep it. There are no subscriptions, and nothing is random: you always see exactly what you get. "Everything" unlocks all eleven.
+
+**How do I flip coins?** Coin Flip is in the panel's Dice tab. Choose "All at once" or "One by one", and use minus and plus for one to six coins. Then tap or shake as usual.
 
 **I bought something and it's locked on another device.** Use the same Apple Account on that device, open the panel, scroll to the bottom and tap Restore purchases.
 
