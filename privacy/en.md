@@ -35,6 +35,8 @@ Owner contact email: [zcengel@yahoo.com](mailto:zcengel@yahoo.com)
 
 The numbers are picked at random on the device. When the iPhone is shaken, the system tells Dice that a shake happened. Dice does not read or store the movement itself.
 
+On Apple Watch, Dice reads the Watch's movement while the app is on the screen, only to notice a shake. The movement is not stored and is not sent anywhere.
+
 ### Purchases
 
 Purchases are handled by Apple through the App Store, under Apple's own privacy policy. The Owner never receives the User's name, email address, payment details or Apple Account. Dice uses Apple's answer only to unlock what was bought.

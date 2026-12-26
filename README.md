@@ -12,9 +12,9 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 ## Common questions
 
-**How do I throw the dice?** Tap the table or shake your iPhone. On an Apple Watch, tap the screen. On a Mac, click the table or press Space.
+**How do I throw the dice?** Tap the table or shake your iPhone. On an Apple Watch, tap the screen or shake your wrist. On a Mac, click the table or press Space.
 
-**How do I change the number of dice?** Use the minus and plus buttons at the bottom, from one to six dice.
+**How do I change the number of dice?** Use the minus and plus buttons at the bottom, from one to six dice. On an Apple Watch, turn the Digital Crown.
 
 **Where are the other dice and looks?** Tap the number of dice at the bottom, such as "2 dice". A panel opens with two tabs, Dice and Looks. Tap anything to see it on the table before you decide.
 
@@ -32,4 +32,4 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 **Why does a D3, D5 or D7 show each number twice?** Fair dice with 3, 5 or 7 sides can't be made as simple shapes. Dice uses a die with 6, 10 or 14 sides and prints each number on two of them, so every number stays equally likely.
 
-**Shaking doesn't work.** Give the iPhone a short, firm shake, back and forth. Tapping the table always works too.
+**Shaking doesn't work.** Give the iPhone, or your wrist with the Apple Watch, a short, firm shake, back and forth. A single flick isn't enough, so that the dice don't throw by accident. Tapping always works too.
