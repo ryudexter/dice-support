@@ -1,6 +1,6 @@
 # Dice
 
-Throw one to six dice on iPhone, iPad, Apple Watch or Mac. Tap the table or shake the phone; on a Mac, click or press Space.
+Throw one to six dice on iPhone, iPad, Apple Watch or Mac. Tap Throw or shake the phone; on a Mac, click Throw or press Space.
 
 This page is Dice's support page. The app's code isn't here.
 
@@ -12,7 +12,11 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 ## Common questions
 
-**How do I throw the dice?** Tap the table or shake your iPhone. On an Apple Watch, tap the screen or shake your wrist. On a Mac, click the table or press Space.
+**How do I throw the dice?** Tap Throw or shake your iPhone. On an Apple Watch, tap the screen or shake your wrist. On a Mac, click Throw or press Space. Touching the table does nothing, so nobody throws by accident.
+
+**How do I shake the dice first?** Hold Throw down, or Space on a Mac. The dice shake until you let go, and then they are thrown. If you change your mind, slide your finger away from the button before you let go, and the dice go back to where they were.
+
+**Can I see earlier throws?** Yes. The small tile in the top left corner is the throw before this one. Tap it to see all of them. The list stays when you close Dice and starts over after four hours without a throw. Clear empties it. The Apple Watch app has no list.
 
 **How do I change the number of dice?** Use the minus and plus buttons at the bottom, from one to six dice. On an Apple Watch, turn the Digital Crown.
 
@@ -24,7 +28,7 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 **How do I keep some dice and throw the rest?** In Five Dice and Ten Thousand, tap the small dice under the table to keep them, then throw. The round arrow starts a new turn.
 
-**How do I flip coins?** Coin Flip is in the panel's Dice tab. Choose "All at once" or "One by one", and use minus and plus for one to six coins. Then tap or shake as usual.
+**How do I flip coins?** Coin Flip is in the panel's Dice tab. Choose "All at once" or "One by one", and use minus and plus for one to six coins. Then tap Throw or shake as usual.
 
 **I bought something and it's locked on another device.** Use the same Apple Account on that device, open the panel, scroll to the bottom and tap Restore purchases.
 
@@ -38,4 +42,4 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**. Say which device you ha
 
 **Why does a D3, D5 or D7 show each number twice?** Fair dice with 3, 5 or 7 sides can't be made as simple shapes. Dice uses a die with 6, 10 or 14 sides and prints each number on two of them, so every number stays equally likely.
 
-**Shaking doesn't work.** Give the iPhone, or your wrist with the Apple Watch, a short, firm shake, back and forth. A single flick isn't enough, so that the dice don't throw by accident. Tapping always works too.
+**Shaking doesn't work.** Give the iPhone, or your wrist with the Apple Watch, a short, firm shake, back and forth. A single flick isn't enough, so that the dice don't throw by accident. Tapping Throw, or the Watch's screen, always works too.

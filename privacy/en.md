@@ -1,6 +1,6 @@
 # Privacy Policy of Dice
 
-Last updated: 26 December 2026
+Last updated: 29 December 2026
 
 Dice throws dice on the User's iPhone, iPad, Apple Watch or Mac. Everything happens on the User's device. Dice has no accounts, shows no advertising, uses no analytics or tracking services, and collects no Personal Data.
 
@@ -13,7 +13,7 @@ Dice throws dice on the User's iPhone, iPad, Apple Watch or Mac. Everything happ
 
 ### Not collected
 
-* Dice does not record throws and does not send them anywhere.
+* Dice does not send throws anywhere. The list of earlier throws is kept only on the device.
 * Dice shows no advertising and uses no analytics or tracking services. It does not use the advertising identifier (IDFA) or tracking cookies, and does not track Users across other companies' apps or websites.
 * Dice does not ask for the User's location, contacts, photos, camera or microphone.
 
@@ -26,6 +26,7 @@ Owner contact email: [zcengel@yahoo.com](mailto:zcengel@yahoo.com)
 ## Types of Data processed
 
 * **Settings:** how many dice are thrown, and which dice and look are chosen. They are kept on the device. The Apple Watch app keeps its own number of dice, on the Watch.
+* **Earlier throws:** what was thrown, with which dice, and when. The list is kept on the device. It starts over when Dice is used after four hours without a throw, and the User can clear it at any time. The Apple Watch app keeps no list.
 * **Purchase information:** which dice and looks have been bought, as provided by Apple. A copy of this list is kept on the device, so that they are there without internet.
 * **Support information:** the content of any email the User sends to the Owner, and the User's email address.
 
@@ -43,7 +44,7 @@ Purchases are handled by Apple through the App Store, under Apple's own privacy 
 
 ### Backups
 
-Dice's settings may be included in backups of the device that the User makes with iCloud or a computer, under the User's own settings and Apple's privacy policy. The Owner has no access to them.
+Dice's settings and its list of earlier throws may be included in backups of the device that the User makes with iCloud or a computer, under the User's own settings and Apple's privacy policy. The Owner has no access to them.
 
 ### Data from Apple
 
@@ -55,7 +56,7 @@ The Privacy Policy and Support links in Dice open pages on GitHub in the User's 
 
 ## Legal basis, place and retention
 
-The Data on the User's device is processed there, at the User's request, to provide the Service. It stays on the device until the User deletes Dice. Support emails are processed on the basis of the agreement with the User or the Owner's legitimate interest in helping its Users, and are stored with the Owner's email provider, which acts as a Data Processor. They are kept as long as needed to answer them, unless the law requires longer.
+The Data on the User's device is processed there, at the User's request, to provide the Service. It stays on the device until the User deletes Dice, except for the list of earlier throws, which is removed sooner as described above. Support emails are processed on the basis of the agreement with the User or the Owner's legitimate interest in helping its Users, and are stored with the Owner's email provider, which acts as a Data Processor. They are kept as long as needed to answer them, unless the law requires longer.
 
 ## The rights of Users
 
